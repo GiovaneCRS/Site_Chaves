@@ -1,0 +1,319 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--claro);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(-50deg, rgb(218, 79, 37), rgb(196, 104, 160));
+    background-repeat: no-repeat;
+    background-position: fixed;
+}
+
+:root {
+    --primaria: #ffa861;
+    --secundaria: #ad4500;
+    --terceira: #047400;
+    --escura: #002909;
+    --MaisEscura: #130a00;
+    --claro: #fff5e9;
+    --vidro: rgba(255, 255, 255, 0.1);
+
+}
+
+/*
+.background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgba(0, 56, 3, 0.5);
+    background-image: url(images/VILA.webp);
+    background-repeat: repeat;
+    background-size: cover;
+    filter: blur(10px);
+    z-index: -1;
+}
+*/
+
+
+.navegacao {
+    position: fixed;
+    background-color: rgba(56, 27, 0, 0.5);
+    width: 100%;
+    z-index: 100;
+    padding: 1.3rem;
+    margin: auto;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 3rem;
+}
+
+.menu-link {
+    text-decoration: none;
+    color: var(--claro);
+    font-weight: 500;
+    font-size: 1.3rem;
+    position: relative;
+    padding: 0.4rem;
+    transition: all 0.5s ease;
+}
+
+@media screen and (max-width: 550px) {
+    .menu-link {
+        font-size: 1.04rem;
+    }
+}
+
+.menu-link::after {
+    content: '';
+    height: 3px;
+    width: 0%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(90deg, var(--primaria), var(--secundaria));
+    transition: all 0.5s ease;
+}
+
+.menu-link:hover::after {
+    width: 100%;
+    font-size: 100%;
+}
+
+.menu-link:hover {
+    font-size: 1.2rem;
+}
+
+.cabecalho {
+    padding-top: 80px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+@media screen and (max-width: 550px) {
+    .cabecalho {
+        transform: scale(0.8);
+    }
+}
+
+.foto-perfil {
+    width: 360px;
+    height: 300px;
+    box-shadow: 0 0 15px rgba(8, 0, 0, 0.5);
+    border-radius: 50%;
+    border: 10px var(var(--vidro))
+}
+
+.titulo-cabecalho {
+    font-size: 3.8rem;
+    color: rgb(78, 35, 0);
+    font-weight: bold;
+    margin: 10px;
+    max-width: 1400px;
+}
+
+@media screen and (max-width: 550px) {
+    .menu {
+        gap: 1.0rem;
+        align-items: center;
+    }
+}
+
+.paragrafo-cabecalho {
+    font-size: 1.6rem;
+}
+
+.sobre {
+    padding: 6rem 3rem;
+    padding-bottom: 300px;
+}
+
+.sobre-titulo {
+    font-size: 3.4rem;
+    text-align: center;
+    margin: 20px;
+    padding-bottom: 3rem;
+}
+
+.sobre-box {
+    padding: 1.4rem;
+    max-width: 550px;
+    margin: 0 auto;
+    border-radius: 20px;
+    border: 2px solid rgba(29, 31, 29, 0.219);
+    background: rgba(56, 16, 0, 0.4);
+}
+
+.sobre-paragrafo {
+    text-align: center;
+    font-size: 1.3rem;
+}
+
+.personagens {
+    padding: 6rem 2rem;
+}
+
+.personagens-titulo {
+    padding-bottom: 5.2rem;
+    font-size: 2.6rem;
+    text-align: center;
+    text-decoration: none;
+    color: var(--claro);
+}
+
+.personagens-titulos {
+    padding-bottom: 1.1rem;
+    font-size: 2.0rem;
+    text-align: center;
+    text-decoration: none;
+    color: var(--claro);
+}
+
+.personagens-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2.2rem;
+    margin: 0 auto;
+    max-width: 1800px;
+
+}
+
+.personagens-card {
+    border-radius: 20px;
+    background: linear-gradient(-80deg, rgba(102, 49, 0, 0.78), rgba(231, 125, 54, 0.78));
+    backdrop-filter: blur(5px);
+    overflow: hidden;
+    transition: all 0.6s ease;
+}
+
+.personagens-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 2px 2px 20px rgba(173, 6, 76, 0.637);
+}
+
+.personagens-imagem {
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.personagens a {
+    text-decoration: none;
+}
+
+.historia {
+    padding: 16rem 3rem;
+    padding-bottom: 300px;
+    margin: 0 auto;
+}
+
+.historia-sobre {
+    padding-bottom: 3.2rem;
+    font-size: 3.3rem;
+    text-align: center;
+    color: var(--claro);
+}
+
+.historia-card {
+    border-radius: 12px;
+    border: solid rgba(0, 56, 3, 0.2) 2px;
+    background: linear-gradient(-80deg, rgba(63, 11, 31, 0.78), rgba(179, 79, 121, 0.78));
+    backdrop-filter: blur(5px);
+    max-width: 350px;
+    transition: all 0.6s ease;
+    margin: auto;  
+    text-align: center;
+}
+
+.historia-card:hover {
+    box-shadow: 5px 5px 15px rgba(0, 56, 3, 0.7);
+    transform: translateY(-2px) scale(1.1);
+}
+
+.história-titulo  {
+    text-align: center;
+    font-size: 1.rem;
+    padding: 1rem;
+}
+
+.história-titulo a {
+    text-decoration: none;
+      color: var(--claro); 
+}
+
+.personagem {
+    padding: 2rem 2rem;
+    margin: 0 auto;
+    border-radius: 20px;
+    background-color: #130a0046;
+    width: 100%;
+   transform: scale(0.9);
+}
+
+.historia-foto {
+    height: 400px;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 14px;
+    aspect-ratio: 1/1;
+    object-fit: center;
+}
+
+.historia-descrição {
+    font-size: 1.4rem;
+}
+
+.carousel {
+    transform: scale(0.77);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding-top: 10rem;
+    margin-bottom: -1rem;
+}
+
+@media screen and (max-width: 550px) {
+    .carousel {
+        transform: scale(0.9);
+    }
+}
+
+.carousel img {
+    max-height: 1000px;
+    max-width: 100%;
+    object-position: top;
+}
+
+.historia-box {
+    min-height: 100vh;
+}
+
+.paragrafo-historia {
+    padding:1rem 3rem ;
+    font-size: 1.3rem;
+    justify-content: center;
+    text-align: justify;
+    text-shadow: 2px 2px 30px var(--MaisEscura);
+}
+
+.paragrafosJuntos {
+    padding-bottom: 180px
+}
